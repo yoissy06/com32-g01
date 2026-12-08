@@ -18,7 +18,7 @@ Institución Universitaria de Barranquilla · Docente: Kevin Erney De Alba Pomá
 | Usuarios de GitHub | yoissy06 · itHanslee |
 | Repositorio | [com32-g01](https://github.com/yoissy06/com32-g01) |
 | Manual publicado | [GitHub Pages](https://yoissy06.github.io/com32-g01/) |
-| Commit evaluado | https://github.com/yoissy06/com32-g01/commit/772f69d7703335cc760dc5e26e78624a79e033b4e72e7b5921945e08c731baac |
+| Commit evaluado | [Consultar historial de commits](https://github.com/yoissy06/com32-g01/commits/main/) | 
 
 ## 1. El negocio
 
