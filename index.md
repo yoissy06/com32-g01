@@ -548,6 +548,11 @@ ORDER BY id;
 ![Manual publicado en GitHub Pages](img/github_pages.png)
 -->
 
+![Evidencia del manual publicado en GitHub Pages](img/github_pages.png)
+
+*Figura. Manual técnico del Sistema de vacunación Delta publicado en GitHub Pages y verificado desde una ventana de navegación privada.*
+
+
 ### Equivalencias Oracle y PostgreSQL
 
 | Concepto | Oracle (09_disparadores.sql) | PostgreSQL (postgres/) |
